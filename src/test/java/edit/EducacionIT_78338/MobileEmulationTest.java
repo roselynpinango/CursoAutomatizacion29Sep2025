@@ -46,5 +46,7 @@ public class MobileEmulationTest {
 	 	driver.findElement(By.id("fileUpload")).sendKeys("C:\\addIntegerData.txt");
 	 		
 	 	driver.findElement(By.cssSelector("#submitMessage")).click();
+	 	
+	 	System.out.println("prueba exitosa de emulación mobile");
 	}
 }
